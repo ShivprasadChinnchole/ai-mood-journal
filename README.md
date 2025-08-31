@@ -24,9 +24,9 @@ A powerful mental wellness application that helps you track your emotions, disco
 ### Installation
 
 1. Clone or download this project
-2. Navigate to the project directory:
+2. Navigate to the Next.js app directory:
    ```bash
-   cd REALTIME-CHAT/nextjs-app
+   cd nextjs-app
    ```
 
 3. Install dependencies:
